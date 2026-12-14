@@ -34,7 +34,7 @@
      inkscape:window-x="0"
      inkscape:window-y="0"
      inkscape:window-maximized="1"
-     inkscape:current-layer="svg11" />
+     inkscape:current-layer="g11" />
   <title
      id="title">DevOps Jeremy</title>
   <desc
@@ -85,9 +85,9 @@
        inkscape:collect="always"
        style="color-interpolation-filters:sRGB"
        id="filter12"
-       x="-0.018918571"
+       x="-0.018566099"
        y="-0.07225876"
-       width="1.0378371"
+       width="1.0371322"
        height="1.1445175">
       <feGaussianBlur
          inkscape:collect="always"
@@ -176,7 +176,7 @@
        fill="#111827"
        font-weight="700"
        id="text12"
-       style="display:inline;stroke:#03cfcd;stroke-opacity:1;stroke-width:4.9;stroke-dasharray:none;filter:url(#filter12)">DevOps</text>
+       style="display:inline;stroke:#03cfcd;stroke-opacity:1;stroke-width:4.9;stroke-dasharray:none;filter:url(#filter12);letter-spacing:-3.45px">DevOps</text>
     <text
        x="776.72882"
        y="704"
@@ -190,7 +190,7 @@
        fill="#111827"
        font-weight="700"
        id="text10"
-       style="display:inline;fill:#000000;fill-opacity:1">DevOps</text>
+       style="line-height:0;letter-spacing:-3.45px;display:inline;fill:#000000;fill-opacity:1">DevOps</text>
   </g>
   <metadata
      id="metadata13">
