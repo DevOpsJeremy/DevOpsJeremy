@@ -66,7 +66,7 @@
        y1="1149.2011"
        x2="651.22145"
        y2="1149.2011"
-       gradientTransform="matrix(1.8451655,0,0,0.54195682,-63.271162,0)"
+       gradientTransform="matrix(1.8451655,0,0,0.54195682,-63.271162,-0.60497967)"
        gradientUnits="userSpaceOnUse">
       <stop
          offset="0"
@@ -85,9 +85,9 @@
        inkscape:collect="always"
        style="color-interpolation-filters:sRGB"
        id="filter12"
-       x="-0.018566099"
+       x="-0.018034987"
        y="-0.07225876"
-       width="1.0371322"
+       width="1.03607"
        height="1.1445175">
       <feGaussianBlur
          inkscape:collect="always"
@@ -176,10 +176,10 @@
        fill="#111827"
        font-weight="700"
        id="text12"
-       style="display:inline;stroke:#03cfcd;stroke-opacity:1;stroke-width:4.9;stroke-dasharray:none;filter:url(#filter12);letter-spacing:-3.45px">DevOps</text>
+       style="display:inline;stroke:#03cfcd;stroke-opacity:1;stroke-width:4.9;stroke-dasharray:none;filter:url(#filter12);letter-spacing:-1px">DevOps</text>
     <text
        x="776.72882"
-       y="704"
+       y="703.39502"
        fill="url(#nameGradient)"
        font-weight="400"
        id="text11"
@@ -190,7 +190,7 @@
        fill="#111827"
        font-weight="700"
        id="text10"
-       style="line-height:0;letter-spacing:-3.45px;display:inline;fill:#000000;fill-opacity:1">DevOps</text>
+       style="line-height:0;letter-spacing:-1px;display:inline;fill:#000000;fill-opacity:1">DevOps</text>
   </g>
   <metadata
      id="metadata13">
