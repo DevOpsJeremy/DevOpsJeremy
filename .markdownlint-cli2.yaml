@@ -3,7 +3,7 @@ config:
   descriptive-link-text: false
 
 overrides:
-    config:
+  - config:
       first-line-heading: false
 
 outputFormatters:
