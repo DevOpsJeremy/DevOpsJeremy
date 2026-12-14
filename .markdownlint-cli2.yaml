@@ -1,0 +1,11 @@
+config:
+  line-length: false
+  descriptive-link-text: false
+
+overrides:
+  - config:
+      first-line-heading: false
+
+outputFormatters:
+  - [markdownlint-cli2-formatter-pretty]
+
